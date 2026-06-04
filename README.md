@@ -4,6 +4,18 @@ DevOps • Automation • Homelab Engineering
 
 ---
 
+## 🧠 Sobre mí
+
+Construyendo sistemas de monitorización distribuida y automatización
+de infraestructuras reales utilizando Docker, WSL y entornos híbridos.
+
+Enfocado en:
+- Arquitectura de sistemas
+- Automatización end-to-end
+- Control remoto de entornos
+
+---
+
 ## 🚀 Proyectos principales
 
 ### 🔥 h4m0_graf
@@ -13,46 +25,47 @@ Sistema de monitorización distribuido con control centralizado.
 - Dashboard en tiempo real
 - Backend + Frontend (Vite)
 - Docker + WSL
+- Arquitectura basada en agentes
 
 ---
 
 ### 🎮 stream-deck-control
-Automatización de entorno DevOps con Stream Deck.
+Automatización de entorno DevOps mediante control físico.
 
-- Control de Docker
-- SSH a servidores remotos
-- Ejecución de entornos completos en un botón
+- Control de Docker desde Stream Deck
+- Conexión remota vía SSH (WireGuard)
+- Ejecución de entornos completos en un solo botón
 
 ---
 
-## 🧠 Stack técnico
+## ⚙️ Stack técnico
 
 - Docker / Docker Compose
 - WSL (Ubuntu / openSUSE)
 - PowerShell + Bash
-- WireGuard (infraestructura)
 - Linux (openSUSE)
+- WireGuard (red privada)
 
 ---
 
 ## 🏗️ Arquitectura
 
-Homelab distribuido con:
+Entorno distribuido con:
 
 - Servidor principal (WSL + Docker)
-- Nodos externos (Intel NUC / clientes)
-- Acceso seguro (WireGuard)
-- Control físico (Stream Deck)
+- Clientes remotos (WireGuard)
+- Automatización centralizada (Stream Deck)
+- Dashboard y monitorización en tiempo real
 
 ---
 
 ## 🎯 Objetivo
 
-Construir un sistema completo de monitorización, automatización y control remoto
-tipo entorno DevOps profesional.
+Desarrollar un ecosistema completo de monitorización,
+automatización y control remoto tipo entorno DevOps profesional.
 
 ---
 
-## 📊 Estado actual
+## 📊 Estado
 
-🚧 Proyecto en desarrollo activo
+🚧 Desarrollo activo
